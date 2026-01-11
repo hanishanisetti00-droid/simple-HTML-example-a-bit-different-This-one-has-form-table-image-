@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Details</title>
+</head>
+<body>
+
+    <h1>Student Registration</h1>
+
+    <form>
+        Name: <input type="text"><br><br>
+        Email: <input type="email"><br><br>
+        Password: <input type="password"><br><br>
+        Gender:
+        <input type="radio" name="g"> Male
+        <input type="radio" name="g"> Female<br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+    <hr>
+
+    <h2>Student List</h2>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Course</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Amit</td>
+            <td>HTML</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Sita</td>
+            <td>CSS</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <img src="https://via.placeholder.com/150" alt="Sample Image">
+
+</body>
+</html>
